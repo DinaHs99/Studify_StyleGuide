@@ -1,0 +1,174 @@
+/* ---------------------------
+   GLOBAL RESET
+----------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: var(--font-sans);
+  line-height: var(--line-height);
+  background: var(--color-bg);
+  color: var(--color-text);
+  padding: var(--space-xl);
+  font-size: var(--font-size-base);
+}
+
+/* ---------------------------
+   PAGE LAYOUT
+----------------------------*/
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+section {
+  margin-bottom: var(--space-xl);
+}
+
+section h2 {
+  font-size: 1.75rem;
+  margin-bottom: var(--space-m);
+  border-bottom: var(--border-width) solid var(--color-border);
+  padding-bottom: var(--space-s);
+  font-weight: 600;
+}
+
+/* ---------------------------
+   COLOR PALETTE
+----------------------------*/
+.color-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: var(--space-l);
+}
+
+.color-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-m);
+  box-shadow: var(--shadow-sm);
+  border: var(--border-width) solid var(--neutral-300);
+}
+
+.color-swatch {
+  height: 80px;
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-s);
+  border: var(--border-width) solid var(--color-border);
+  background: var(--bg);
+}
+
+.color-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+/* ---------------------------
+   TYPOGRAPHY
+----------------------------*/
+
+.logo-text {
+    font-family: var(--font-logo);
+    font-size: 45px;
+    color: var(--color-accent);
+    text-transform: uppercase;
+}
+.typography-sample {
+  background: var(--color-surface);
+  padding: var(--space-l);
+  margin-bottom: var(--space-m);
+  border-radius: var(--radius-md);
+  border: var(--border-width) solid var(--neutral-300);
+  box-shadow: var(--shadow-sm);
+}
+
+.typography-sample p {
+  margin-top: var(--space-xs);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+/* ---------------------------
+   COMPONENT PREVIEW
+----------------------------*/
+.component-preview {
+  background: var(--color-surface);
+  padding: var(--space-xl);
+  border: var(--border-width) solid var(--neutral-300);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-l);
+  box-shadow: var(--shadow-sm);
+}
+
+.component-preview h3 {
+  margin-bottom: var(--space-m);
+}
+
+
+/* ---------------------------
+   BUTTONS
+----------------------------*/
+.button-preview button {
+  padding: var(--space-s) var(--space-m);
+  border-radius: var(--radius-sm);
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  margin-right: var(--space-xs);
+  transition: background var(--transition-fast), 
+              transform var(--transition-fast);
+}
+
+/* Primary Button */
+.button-preview .primary {
+  background: var(--color-primary);
+  color: white;
+}
+
+.button-preview .primary:hover {
+  background: var(--primary-600);
+}
+
+.button-preview .primary:active {
+  background: var(--primary-700);
+  transform: scale(0.97);
+}
+
+/* Secondary Button */
+.button-preview .secondary {
+  background: var(--neutral-300);
+  color: var(--color-text);
+}
+
+.button-preview .secondary:hover {
+  background: var(--neutral-400);
+}
+
+.button-preview .secondary:active {
+  background: var(--neutral-500);
+  transform: scale(0.97);
+}
+
+/* Disabled */
+.button-preview button:disabled {
+  background: var(--neutral-200);
+  color: var(--color-text-muted);
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* ---------------------------
+   UTILITIES
+----------------------------*/
+.code {
+  background: #222;
+  color: var(--neutral-50);
+  padding: var(--space-m);
+  border-radius: var(--radius-sm);
+  font-family: monospace;
+  font-size: var(--font-size-sm);
+  overflow-x: auto;
+}

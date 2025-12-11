@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studify – CSS Style Guide</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vibes&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+  <!-- Reset CSS -->
+  <link rel="stylesheet" href="./css/reset.css">
+
+  <!-- Global Tokens (CSS Variables) - MUSS VOR style.css kommen -->
+  <link rel="stylesheet" href="./css/variables.css">
+
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <header class="page-header">
+    <h1>Studify – Style Guide</h1>
+    <p>Your official design system & component library.</p>
+  </header>
+
+  <main>
+
+    <!-- ================================ -->
+    <!-- A. BRAND & DESIGN TOKENS -->
+    <!-- ================================ -->
+
+    <section id="logo">
+      <h2>1. Logo</h2>
+      <p>Primary logotype using the Vibes font:</p>
+      <div class="logo-preview">
+        <span class="logo-text">Studify</span>
+      </div>
+    </section>
+
+    <section id="typography">
+      <h2>2. Typography</h2>
+
+      <h3>Font Families</h3>
+      <ul>
+        <li><strong>Logo font:</strong> Vibes</li>
+        <li><strong>UI font:</strong> Quicksand</li>
+      </ul>
+
+      <h3>Base Font Size</h3>
+      <p>16px</p>
+
+      <h3>Text Samples</h3>
+      <h1>Heading 1 – The quick brown fox jumps over the lazy dog</h1>
+      <h2>Heading 2 – The quick brown fox jumps over the lazy dog</h2>
+      <h3>Heading 3 – The quick brown fox jumps over the lazy dog</h3>
+      <p>Paragraph – The quick brown fox jumps over the lazy dog.</p>
+
+      <ul>
+        <li>Unordered list item</li>
+        <li>Another list item</li>
+      </ul>
+      <ol>
+        <li>Ordered list item</li>
+        <li>Second item</li>
+      </ol>
+    </section>
+
+    <section id="colors">
+      <h2>3. Color Palette</h2>
+
+      <h3>Brand Colors (Custom Properties)</h3>
+      <div class="color-grid">
+        <div class="color-box" style="--bg: var(--brand-100)">brand-100</div>
+        <div class="color-box" style="--bg: var(--brand-80)">brand-80</div>
+        <div class="color-box" style="--bg: var(--brand-60)">brand-60</div>
+      </div>
+
+      <h3>Neutral Colors</h3>
+      <div class="color-grid">
+        <div class="color-box" style="--bg: var(--gray-100)">gray-100</div>
+        <div class="color-box" style="--bg: var(--gray-90)">gray-90</div>
+        <div class="color-box" style="--bg: var(--gray-80)">gray-80</div>
+      </div>
+
+      <h3>Semantic Tokens</h3>
+      <ul>
+        <li>--color-text</li>
+        <li>--color-surface</li>
+        <li>--color-accent</li>
+        <li>--color-border</li>
+        <li>--color-error</li>
+      </ul>
+    </section>
+
+    <section id="spacing">
+      <h2>4. Spacing Scale</h2>
+      <ul>
+        <li>--space-xs</li>
+        <li>--space-s</li>
+        <li>--space-m</li>
+        <li>--space-l</li>
+      </ul>
+    </section>
+
+    <section id="other-tokens">
+      <h2>5. Other Tokens</h2>
+      <ul>
+        <li>--radius-s · --radius-m · --radius-l</li>
+        <li>--shadow-s · --shadow-m</li>
+        <li>--transition-fast · --transition-normal</li>
+      </ul>
+    </section>
+
+    <!-- COMPONENTS -->
+
+    <section id="links">
+      <h2>1. Links</h2>
+      <p><a href="#">Default link</a></p>
+      <p class="link-states">Hover · Active · Focus · Visited (show examples using classes)</p>
+    </section>
+
+    <section id="buttons">
+      <h2>2. Buttons</h2>
+      <button class="btn btn-primary">Primary Button</button>
+      <button class="btn btn-secondary">Secondary Button</button>
+      <button class="btn btn-primary" disabled>Disabled Button</button>
+    </section>
+
+    <section id="forms">
+      <h2>3. Form Inputs</h2>
+
+      <label>
+        Default input:
+        <input type="text" placeholder="Type something…" />
+      </label>
+
+      <label>
+        Textarea:
+        <textarea placeholder="Your message"></textarea>
+      </label>
+
+      <label>
+        Select:
+        <select>
+          <option>Option A</option>
+          <option>Option B</option>
+        </select>
+      </label>
+
+      <p>Show hover, focus, error, disabled with helper classes.</p>
+    </section>
+
+    <section id="card">
+      <h2>4. Card Component</h2>
+      <div class="card">
+        <img src="placeholder.jpg" alt="Demo image">
+        <h3>Card Title</h3>
+        <p>Brief description text goes here.</p>
+        <button class="btn btn-primary">Read more</button>
+      </div>
+    </section>
+
+    <section id="figure">
+      <h2>5. Figure Component</h2>
+
+      <figure class="figure figure--a">
+        <img src="placeholder.jpg" alt="">
+        <figcaption>Figure version A</figcaption>
+      </figure>
+
+      <figure class="figure figure--b">
+        <img src="placeholder.jpg" alt="">
+        <figcaption>Figure version B</figcaption>
+      </figure>
+    </section>
+
+    <section id="custom-component">
+      <h2>6. Project-Specific Component</h2>
+      <p>Your custom component goes here.</p>
+    </section>
+
+    <!-- METHODOLOGY -->
+
+    <section id="methodology">
+      <h2>CSS Methodology</h2>
+      <p>Explain your BEM / Utility / Hybrid choice here.</p>
+    </section>
+
+  </main>
+
+  <footer class="page-footer">
+    <p>© 2025 Studify – Style Guide</p>
+  </footer>
+</body>
+</html>
