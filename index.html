@@ -10,29 +10,51 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Vibes&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
 
-  <!-- Reset CSS -->
   <link rel="stylesheet" href="./css/reset.css">
-
-  <!-- Global Tokens (CSS Variables) - MUSS VOR style.css kommen -->
   <link rel="stylesheet" href="./css/variables.css">
-
-  <!-- Main Styles -->
   <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/components.css">
 </head>
 
 <body>
-  <header class="page-header">
-    <h1>Studify – Style Guide</h1>
-    <p>Your official design system & component library.</p>
-  </header>
 
-  <main>
+  <!-- ========================= -->
+  <!-- LEFT SIDEBAR NAVIGATION -->
+  <!-- ========================= -->
+  <aside class="sidebar">
+    <h2 class="sidebar-logo">Studify</h2>
+    <nav>
+      <ul>
+        <li><a href="#logo">Logo</a></li>
+        <li><a href="#typography">Typography</a></li>
+        <li><a href="#colors">Color Palette</a></li>
+        <li><a href="#spacing">Spacing</a></li>
+        <li><a href="#other-tokens">Other Tokens</a></li>
+        <li class="sidebar-section-title">Components</li>
+        <li><a href="#links">Links</a></li>
+        <li><a href="#buttons">Buttons</a></li>
+        <li><a href="#forms">Form Inputs</a></li>
+        <li><a href="#card">Card</a></li>
+        <li><a href="#figure">Figure</a></li>
+        <li><a href="#custom-component">Custom Component</a></li>
+        <li class="sidebar-section-title">Methodology</li>
+        <li><a href="#methodology">CSS Strategy</a></li>
+      </ul>
+    </nav>
+  </aside>
 
-    <!-- ================================ -->
-    <!-- A. BRAND & DESIGN TOKENS -->
-    <!-- ================================ -->
+  <!-- ========================= -->
+  <!-- MAIN CONTENT -->
+  <!-- ========================= -->
+  <main class="content">
 
-    <section id="logo">
+    <header class="page-header">
+      <h1>Studify – Style Guide</h1>
+      <p>Your official design system & component library.</p>
+    </header>
+
+    <!-- SECTIONS -->
+    <section id="logo" class="section-card">
       <h2>1. Logo</h2>
       <p>Primary logotype using the Vibes font:</p>
       <div class="logo-preview">
@@ -40,159 +62,130 @@
       </div>
     </section>
 
-    <section id="typography">
+    <section id="typography" class="section-card">
       <h2>2. Typography</h2>
-
-      <h3>Font Families</h3>
+      <h3>Font families</h3>
       <ul>
         <li><strong>Logo font:</strong> Vibes</li>
         <li><strong>UI font:</strong> Quicksand</li>
       </ul>
-
-      <h3>Base Font Size</h3>
-      <p>16px</p>
 
       <h3>Text Samples</h3>
       <h1>Heading 1 – The quick brown fox jumps over the lazy dog</h1>
       <h2>Heading 2 – The quick brown fox jumps over the lazy dog</h2>
       <h3>Heading 3 – The quick brown fox jumps over the lazy dog</h3>
       <p>Paragraph – The quick brown fox jumps over the lazy dog.</p>
-
-      <ul>
-        <li>Unordered list item</li>
-        <li>Another list item</li>
-      </ul>
-      <ol>
-        <li>Ordered list item</li>
-        <li>Second item</li>
-      </ol>
     </section>
 
-    <section id="colors">
+    <section id="colors" class="section-card">
       <h2>3. Color Palette</h2>
 
-      <h3>Brand Colors (Custom Properties)</h3>
-      <div class="color-grid">
-        <div class="color-box" style="--bg: var(--brand-100)">brand-100</div>
-        <div class="color-box" style="--bg: var(--brand-80)">brand-80</div>
-        <div class="color-box" style="--bg: var(--brand-60)">brand-60</div>
+      <h3>Brand Colors</h3>
+      <div class="token-grid" data-type="color">
+        <div class="token color" style="--token-color: var(--brand-100)">brand-100</div>
+        <div class="token color" style="--token-color: var(--brand-80)">brand-80</div>
+        <div class="token color" style="--token-color: var(--brand-60)">brand-60</div>
       </div>
 
       <h3>Neutral Colors</h3>
-      <div class="color-grid">
-        <div class="color-box" style="--bg: var(--gray-100)">gray-100</div>
-        <div class="color-box" style="--bg: var(--gray-90)">gray-90</div>
-        <div class="color-box" style="--bg: var(--gray-80)">gray-80</div>
+      <div class="token-grid" data-type="color">
+        <div class="token color" style="--token-color: var(--gray-100)">gray-100</div>
+        <div class="token color" style="--token-color: var(--gray-90)">gray-90</div>
+        <div class="token color" style="--token-color: var(--gray-80)">gray-80</div>
       </div>
-
-      <h3>Semantic Tokens</h3>
-      <ul>
-        <li>--color-text</li>
-        <li>--color-surface</li>
-        <li>--color-accent</li>
-        <li>--color-border</li>
-        <li>--color-error</li>
-      </ul>
     </section>
 
-    <section id="spacing">
+    <section id="spacing" class="section-card">
       <h2>4. Spacing Scale</h2>
-      <ul>
-        <li>--space-xs</li>
-        <li>--space-s</li>
-        <li>--space-m</li>
-        <li>--space-l</li>
-      </ul>
+      <div class="token-grid">
+        <div class="token spacing">--space-xs</div>
+        <div class="token spacing">--space-s</div>
+        <div class="token spacing">--space-m</div>
+        <div class="token spacing">--space-l</div>
+      </div>
     </section>
 
-    <section id="other-tokens">
+    <section id="other-tokens" class="section-card">
       <h2>5. Other Tokens</h2>
       <ul>
-        <li>--radius-s · --radius-m · --radius-l</li>
-        <li>--shadow-s · --shadow-m</li>
-        <li>--transition-fast · --transition-normal</li>
+        <li>Border radius tokens</li>
+        <li>Shadow tokens</li>
+        <li>Transition durations</li>
       </ul>
     </section>
 
-    <!-- COMPONENTS -->
-
-    <section id="links">
+    <!-- COMPONENT LIBRARY -->
+    <section id="links" class="section-card">
       <h2>1. Links</h2>
-      <p><a href="#">Default link</a></p>
-      <p class="link-states">Hover · Active · Focus · Visited (show examples using classes)</p>
+      <div class="component-preview">
+        <a href="#">Default link</a>
+        <a class="accent" href="#">Accent link</a>
+        <a class="accent-outline" href="#">Outlined link</a>
+      </div>
     </section>
 
-    <section id="buttons">
+    <section id="buttons" class="section-card">
       <h2>2. Buttons</h2>
-      <button class="btn btn-primary">Primary Button</button>
-      <button class="btn btn-secondary">Secondary Button</button>
-      <button class="btn btn-primary" disabled>Disabled Button</button>
+      <div class="component-preview">
+        <button class="btn btn-primary">Primary</button>
+        <button class="btn btn-primary-outline">Primary Outline</button>
+        <button class="btn btn-accent">Accent</button>
+        <button class="btn btn-gray">Gray</button>
+        <button class="btn btn-primary" disabled>Disabled</button>
+      </div>
     </section>
 
-    <section id="forms">
+    <section id="forms" class="section-card">
       <h2>3. Form Inputs</h2>
-
-      <label>
-        Default input:
-        <input type="text" placeholder="Type something…" />
-      </label>
-
-      <label>
-        Textarea:
-        <textarea placeholder="Your message"></textarea>
-      </label>
-
-      <label>
-        Select:
+      <div class="component-preview forms">
+        <input type="text" placeholder="Default input">
+        <textarea placeholder="Textarea"></textarea>
         <select>
           <option>Option A</option>
           <option>Option B</option>
         </select>
-      </label>
-
-      <p>Show hover, focus, error, disabled with helper classes.</p>
-    </section>
-
-    <section id="card">
-      <h2>4. Card Component</h2>
-      <div class="card">
-        <img src="placeholder.jpg" alt="Demo image">
-        <h3>Card Title</h3>
-        <p>Brief description text goes here.</p>
-        <button class="btn btn-primary">Read more</button>
       </div>
     </section>
 
-    <section id="figure">
-      <h2>5. Figure Component</h2>
+    <section id="card" class="section-card">
+      <h2>4. Card Component</h2>
+      <div class="card-demo">
+        <div class="card">
+          <img src="placeholder.jpg" alt="">
+          <h3>Card Title</h3>
+          <p>Description text…</p>
+          <button class="btn btn-primary">Read more</button>
+        </div>
+      </div>
+    </section>
 
+    <section id="figure" class="section-card">
+      <h2>5. Figure Component</h2>
       <figure class="figure figure--a">
-        <img src="placeholder.jpg" alt="">
-        <figcaption>Figure version A</figcaption>
+        <img src="placeholder.jpg">
+        <figcaption>Version A</figcaption>
       </figure>
 
       <figure class="figure figure--b">
-        <img src="placeholder.jpg" alt="">
-        <figcaption>Figure version B</figcaption>
+        <img src="placeholder.jpg">
+        <figcaption>Version B</figcaption>
       </figure>
     </section>
 
-    <section id="custom-component">
-      <h2>6. Project-Specific Component</h2>
-      <p>Your custom component goes here.</p>
+    <section id="custom-component" class="section-card">
+      <h2>6. Custom Component</h2>
+      <p>Your project-specific component.</p>
     </section>
 
-    <!-- METHODOLOGY -->
-
-    <section id="methodology">
+    <section id="methodology" class="section-card">
       <h2>CSS Methodology</h2>
-      <p>Explain your BEM / Utility / Hybrid choice here.</p>
+      <p>Explain your methodology here.</p>
     </section>
+
+    <footer class="page-footer">
+      <p>© 2025 Studify – Style Guide</p>
+    </footer>
 
   </main>
-
-  <footer class="page-footer">
-    <p>© 2025 Studify – Style Guide</p>
-  </footer>
 </body>
 </html>
