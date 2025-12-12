@@ -69,50 +69,119 @@
         <li><strong>Logo font:</strong> Vibes</li>
         <li><strong>UI font:</strong> Quicksand</li>
       </ul>
-
+      <div class="text-samples">
       <h3>Text Samples</h3>
       <h1>Heading 1 – The quick brown fox jumps over the lazy dog</h1>
       <h2>Heading 2 – The quick brown fox jumps over the lazy dog</h2>
       <h3>Heading 3 – The quick brown fox jumps over the lazy dog</h3>
       <p>Paragraph – The quick brown fox jumps over the lazy dog.</p>
-    </section>
-
-    <section id="colors" class="section-card">
-      <h2>3. Color Palette</h2>
-
-      <h3>Brand Colors</h3>
-      <div class="token-grid" data-type="color">
-        <div class="token color" style="--token-color: var(--brand-100)">brand-100</div>
-        <div class="token color" style="--token-color: var(--brand-80)">brand-80</div>
-        <div class="token color" style="--token-color: var(--brand-60)">brand-60</div>
-      </div>
-
-      <h3>Neutral Colors</h3>
-      <div class="token-grid" data-type="color">
-        <div class="token color" style="--token-color: var(--gray-100)">gray-100</div>
-        <div class="token color" style="--token-color: var(--gray-90)">gray-90</div>
-        <div class="token color" style="--token-color: var(--gray-80)">gray-80</div>
       </div>
     </section>
 
-    <section id="spacing" class="section-card">
-      <h2>4. Spacing Scale</h2>
-      <div class="token-grid">
-        <div class="token spacing">--space-xs</div>
-        <div class="token spacing">--space-s</div>
-        <div class="token spacing">--space-m</div>
-        <div class="token spacing">--space-l</div>
-      </div>
-    </section>
+<section id="colors" class="section-card">
+  <h2>3. Color Palette</h2>
 
-    <section id="other-tokens" class="section-card">
-      <h2>5. Other Tokens</h2>
-      <ul>
-        <li>Border radius tokens</li>
-        <li>Shadow tokens</li>
-        <li>Transition durations</li>
-      </ul>
-    </section>
+  <!-- PRIMARY -->
+  <h3>Primary (Orange)</h3>
+  <div class="token-grid">
+    <div class="token color" style="--token-color: var(--primary-50)">primary-50</div>
+    <div class="token color" style="--token-color: var(--primary-100)">primary-100</div>
+    <div class="token color" style="--token-color: var(--primary-200)">primary-200</div>
+    <div class="token color" style="--token-color: var(--primary-300)">primary-300</div>
+    <div class="token color is-main" style="--token-color: var(--primary-500)">primary-500</div>
+    <div class="token color" style="--token-color: var(--primary-700)">primary-700</div>
+    <div class="token color" style="--token-color: var(--primary-900)">primary-900</div>
+  </div>
+
+  <!-- ACCENT -->
+  <h3>Accent (Green)</h3>
+  <div class="token-grid">
+    <div class="token color" style="--token-color: var(--accent-50)">accent-50</div>
+    <div class="token color" style="--token-color: var(--accent-100)">accent-100</div>
+    <div class="token color" style="--token-color: var(--accent-200)">accent-200</div>
+    <div class="token color" style="--token-color: var(--accent-300)">accent-300</div>
+    <div class="token color is-main" style="--token-color: var(--accent-500)">accent-500</div>
+    <div class="token color" style="--token-color: var(--accent-700)">accent-700</div>
+    <div class="token color" style="--token-color: var(--accent-900)">accent-900</div>
+  </div>
+
+  <!-- NEUTRAL -->
+  <h3>Neutral</h3>
+  <div class="token-grid">
+    <div class="token color" style="--token-color: var(--neutral-50)">neutral-50</div>
+    <div class="token color" style="--token-color: var(--neutral-100)">neutral-100</div>
+    <div class="token color" style="--token-color: var(--neutral-300)">neutral-300</div>
+    <div class="token color" style="--token-color: var(--neutral-500)">neutral-500</div>
+    <div class="token color" style="--token-color: var(--neutral-700)">neutral-700</div>
+    <div class="token color" style="--token-color: var(--neutral-900)">neutral-900</div>
+  </div>
+
+  <!-- SEMANTIC -->
+  <h3>Semantic Tokens</h3>
+  <div class="token-grid">
+    <div class="token color" style="--token-color: var(--color-bg)">color-bg</div>
+    <div class="token color" style="--token-color: var(--color-surface)">color-surface</div>
+    <div class="token color" style="--token-color: var(--color-primary)">color-primary</div>
+    <div class="token color" style="--token-color: var(--color-accent)">color-accent</div>
+    <div class="token color" style="--token-color: var(--color-error)">color-error</div>
+  </div>
+</section>
+
+
+   <section id="spacing" class="section-card">
+  <h2>4. Spacing Scale</h2>
+
+  <div class="token-grid spacing-grid">
+    <div class="token spacing" style="--space: var(--main-padding)">
+      <span class="spacing-box"></span>
+      <code>--main-padding</code>
+      <small>2.75rem</small>
+    </div>
+
+    <div class="token spacing" style="--space: var(--small-padding)">
+      <span class="spacing-box"></span>
+      <code>--small-padding</code>
+      <small>3.5rem</small>
+    </div>
+
+    <div class="token spacing" style="--space: var(--block-padding)">
+      <span class="spacing-box"></span>
+      <code>--block-padding</code>
+      <small>6.1rem</small>
+    </div>
+
+    <div class="token spacing" style="--space: var(--inline-padding)">
+      <span class="spacing-box"></span>
+      <code>--inline-padding</code>
+      <small>10.8rem</small>
+    </div>
+  </div>
+</section>
+
+
+  <section id="other-tokens" class="section-card">
+  <h2>5. Other Tokens</h2>
+
+  <h3>Border Radius</h3>
+  <div class="token-grid">
+    <div class="token radius" style="--radius: var(--radius-sm)">radius-sm</div>
+    <div class="token radius" style="--radius: var(--radius-md)">radius-md</div>
+    <div class="token radius" style="--radius: var(--radius-lg)">radius-lg</div>
+  </div>
+
+  <h3>Shadows</h3>
+  <div class="token-grid">
+    <div class="token shadow" style="--shadow: var(--shadow-sm)">shadow-sm</div>
+    <div class="token shadow" style="--shadow: var(--shadow-md)">shadow-md</div>
+  </div>
+
+  <h3>Transitions</h3>
+  <div class="token-grid">
+    <div class="token transition" style="--transition: var(--transition-fast)">transition-fast</div>
+    <div class="token transition" style="--transition: var(--transition)">transition-default</div>
+  </div>
+</section>
+
 
     <!-- COMPONENT LIBRARY -->
     <section id="links" class="section-card">
@@ -136,16 +205,37 @@
     </section>
 
     <section id="forms" class="section-card">
-      <h2>3. Form Inputs</h2>
-      <div class="component-preview forms">
-        <input type="text" placeholder="Default input">
-        <textarea placeholder="Textarea"></textarea>
-        <select>
-          <option>Option A</option>
-          <option>Option B</option>
-        </select>
-      </div>
-    </section>
+  <h2>3. Form Inputs</h2>
+
+  <form class="component-preview form">
+    
+    <label class="form-field">
+      <span>Name</span>
+      <input type="text" placeholder="Your name">
+    </label>
+
+    <label class="form-field">
+      <span>Email</span>
+      <input type="email" placeholder="your@email.com">
+    </label>
+
+    <label class="form-field">
+      <span>Message</span>
+      <textarea placeholder="Write your message..."></textarea>
+    </label>
+
+    <label class="form-checkbox">
+      <input type="checkbox">
+      <span>I would like to receive the newsletter.</span>
+    </label>
+
+    <button type="submit" class="btn btn-primary">
+      Submit
+    </button>
+
+  </form>
+</section>
+
 
     <section id="card" class="section-card">
       <h2>4. Card Component</h2>

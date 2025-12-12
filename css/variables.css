@@ -4,11 +4,14 @@
   --font-logo: 'Vibes', cursive;
 
   /* Type scale */
-  --font-size-base: 16px;
-  --font-size-sm: 0.875rem; /*14px*/
-  --font-size-md: 1rem;     /*16px*/
+  
+  --font-size-h1: 3.052rem;
+  --font-size-h2: 2.441rem;
+  --font-size-h3: 1.953rem;
+  --font-size-h5: 1.563rem;
   --font-size-ul: 1.25rem;  /*20px*/
-  --font-size-lg: 1.125rem; /*18px*/
+  --font-size-p: 1rem; /*16px*/
+  --font-size-small: 0.875rem; /*14px*/
   --line-height: 1.5;
 
   /* Primary (orange family) */
@@ -56,8 +59,10 @@
   --color-text: #1E1E1E;
   --color-text-muted: #BAB5B5;
   --color-accent: var(--accent-500);
-  --color-primary: var(--primary-500);
+  --color-primary: var(--primary-400);
   --color-error: var(--primary-800);
+  --color-card: #fffff7;
+  
 
   /* Spacing scale */
 
@@ -70,9 +75,9 @@
   /* Radii, shadows, borders, transitions */
   --radius-sm: 6px;
   --radius-md: 12px;
-  --radius-lg: 20px;
-  --shadow-sm: 0 1px 2px rgba(40, 29, 16, 0.06);
-  --shadow-md: 0 6px 18px rgba(40, 29, 16, 0.06);
+  --radius-lg: 19px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 6px 18px rgba(7, 7, 7, 0.06);
   --border-width: 1px;
   --transition-fast: 180ms;
   --transition: 280ms cubic-bezier(.2,.9,.2,1);
