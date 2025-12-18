@@ -1,0 +1,75 @@
+/*
+  CSS Reset – Accessible & Minimal
+  Project: Studify Style Guide
+*/
+
+/* Box sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Remove default margins */
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+}
+
+/* Headings & text */
+h1, h2, h3, h4, h5, h6,
+p, blockquote, figure, figcaption {
+  margin: 0;
+}
+
+/* Lists */
+ul,
+ol {
+  margin: 0;
+  padding-left: 1.25em;
+}
+
+/* Media */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Forms */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Accessibility: visible focus */
+:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 3px;
+}
