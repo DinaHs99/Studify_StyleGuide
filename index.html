@@ -241,10 +241,12 @@
       <h2>4. Card Component</h2>
       <div class="card-demo">
         <div class="card">
-          <img src="placeholder.jpg" alt="">
-          <h3>Card Title</h3>
-          <p>Description text…</p>
-          <button class="btn btn-primary">Read more</button>
+          <div class="card_top"></div>
+          <div class="card_bottom">
+            <h4>Card Title</h4>
+            <p>Description text…</p>
+            <button class="btn btn-primary">Show</button>
+          </div>
         </div>
       </div>
     </section>
@@ -252,24 +254,39 @@
     <section id="figure" class="section-card">
       <h2>5. Figure Component</h2>
       <figure class="figure figure--a">
-        <img src="placeholder.jpg">
-        <figcaption>Version A</figcaption>
+        <img src="./assets/fig_img.png">
       </figure>
 
       <figure class="figure figure--b">
-        <img src="placeholder.jpg">
-        <figcaption>Version B</figcaption>
+        <img src="./assets/fig_img.png">
+        <figcaption>Version with a caption</figcaption>
       </figure>
     </section>
 
-    <section id="custom-component" class="section-card">
-      <h2>6. Custom Component</h2>
-      <p>Your project-specific component.</p>
+    <section id="custom-component">
+      <h2>6. Project-Specific Component</h2>
+      <div class="to-do-item">
+        <h4>Example To-Do Heading</h4>
+        <p>Lorem ipsum dolor sit amet consectetur.</br> 
+        Vitae id tristique leo neque sit posuere ultricies bibendum.
+        </p>
+        <p class="date"><span>Overdue! </span>Tue 23 December 2025 23:59</p>
+        <div class="to-do-buttons">
+          <button class="btn btn-primary">Edit</button>
+          <button class="btn btn-secondary">Mark as done</button>
+          <button class="btn btn-primary">Delete</button>
+        </div>
+      </div>
     </section>
+
 
     <section id="methodology" class="section-card">
       <h2>CSS Methodology</h2>
-      <p>Explain your methodology here.</p>
+      <p>Our CSS methodology of choice is mainly utility classes with some implementation of BEM practices.\n</br>
+      The <a href='https://getbem.com/introduction/'>BEM (Block-Element-Modifier) notation</a> provides a maintainable naming convention of CSS elements in the form of block__element--modifier.</br>
+      The <a href="https://tailwindcss.com/docs/styling-with-utility-classes">Utility classes notation</a> allows for reusability of code and further maintailability by providing elements with multiple classes to inherit the style from.</br>
+      In our case, elements such as buttons and tokens greatly benefit from the code reusability and style consistencies of utility classes.</br>
+      Meanwhile the figure components implement the modifier to differentiate between variations, allowing for potential future scalability.</p>
     </section>
 
     <footer class="page-footer">
