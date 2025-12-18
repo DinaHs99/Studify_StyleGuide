@@ -65,7 +65,10 @@
   
 
   /* Spacing scale */
-
+  --space-xs: 0.5rem;
+  --space-s: 1rem;
+  --space-m: 2rem;
+  --space-l: 4rem;
 
   --block-padding:  6.1rem;
   --small-padding: 3.5rem;

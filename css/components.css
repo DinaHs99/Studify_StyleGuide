@@ -169,15 +169,14 @@ a.accent-outline:hover {
   color: #fff;
 }
 
-a:focus{
-  .accent{
-    outline: 1px solid var(--color-accent);
-    outline-offset: 2px;
-  }
+a:focus {
   outline: 1px solid var(--color-primary);
   outline-offset: 2px;
 }
 
+a.accent:focus {
+  outline: 1px solid var(--color-accent);
+}
 
 /* -----------------------------------
    BUTTONS
@@ -365,58 +364,63 @@ a:focus{
 /* -----------------------------------
    CUSTOM COMPONENT: TO-DO LIST ITEM
 ----------------------------------- */
-.to-do-item{
-    padding: 0rem 1.5rem;
-    background-color: #ffffff;
-    width: 36rem;
-    height:17.2rem;
-    display:flex;
-    flex-direction: column;
-    gap:0.625rem;
-    border-radius:1.25rem;
-    span{
-        color:var(--color-error);
-    }
-    .to-do-buttons{
-        display:flex;
-        flex-direction: row;
-        justify-content: space-between;
-    }
+.to-do-item {
+  padding: 0rem 1.5rem;
+  background-color: #ffffff;
+  width: 36rem;
+  height: 17.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  border-radius: 1.25rem;
 }
+
+.to-do-item span {
+  color: var(--color-error);
+}
+
+.to-do-item .to-do-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
 
 /* -----------------------------------
    CARD COMPONENT
 ----------------------------------- */
-.card{
-    height:24.7rem;
-    width:21.5rem;
-    box-shadow:0rem 0.25rem 0.25rem hsla(0,0%,0%,25%);
-    border-radius: 1.25rem;
-    .card_top{
-        border-radius:1.25rem 1.25rem 0rem rem;
-        background-image: url('../assets/card_img.png');
-        object-fit: cover;
-        height:229px;
-    }
-    .card_bottom{
-        border-radius:0rem 0rem 1.25rem 1.25rem;
-        padding-left:1.25rem;
-        justify-content: start;
-        .btn{
-            width:fit-content;
-        }
-    }
+.card {
+  height: 24.7rem;
+  width: 21.5rem;
+  box-shadow: 0rem 0.25rem 0.25rem hsla(0,0%,0%,25%);
+  border-radius: 1.25rem;
 }
+
+.card_top {
+  border-radius: 1.25rem 1.25rem 0 0;
+  background-image: url('../assets/card_img.png');
+  background-size: cover;
+  height: 229px;
+}
+
+.card_bottom {
+  border-radius: 0 0 1.25rem 1.25rem;
+  padding-left: 1.25rem;
+}
+
+.card_bottom .btn {
+  width: fit-content;
+}
+
 /* -----------------------------------
    FIGURE COMPONENT
 ----------------------------------- */
-.figure:has(figcaption){
-  figcaption{
+.figure:has(figcaption) figcaption{
+  
     top: -2.6rem;
     background-color: hsla(0,0%,100%,25%);
     position: relative;
     height: 2.5;
     line-height: 2.2rem;
     padding-left: 1.25rem;
-  }
+  
 }
